@@ -1,0 +1,20 @@
+{
+  "appId": "com.paglu.bubbleshooter",
+  "appName": "Bubble Paglu",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 1200,
+      "backgroundColor": "#0b1124",
+      "showSpinner": false
+    },
+    "StatusBar": {
+      "style": "DARK",
+      "backgroundColor": "#0b1124"
+    }
+  }
+}

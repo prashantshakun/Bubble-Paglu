@@ -1,0 +1,6 @@
+{
+  "name": "Bubble Paglu – The Ultimate Bubble Shooter",
+  "description": "An original offline-first 2D bubble shooter game with accurate hexagonal physics, 120+ validated levels, 11 game modes, special bubbles, boosters, 24 themes, daily challenges, and full accessibility support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
